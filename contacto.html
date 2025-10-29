@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Mis Series Favoritas</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <h1>Contacto - Mis Series Favoritas</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="acerca.html">Acerca de</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Formulario de contacto</h2>
+      <p>Si quieres enviarme un mensaje, completa el siguiente formulario:</p>
+      <form action="#" method="post">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" required minlength="2" placeholder="Tu nombre"><br><br>
+
+        <label for="email">Correo electrónico:</label><br>
+        <input type="email" id="email" name="email" required placeholder="tu@email.com"><br><br>
+
+        <label for="asunto">Asunto:</label><br>
+        <input type="text" id="asunto" name="asunto" required placeholder="Motivo del mensaje"><br><br>
+
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" rows="6" cols="40" required placeholder="Escribe tu mensaje..."></textarea><br><br>
+
+        <input type="submit" value="Enviar">
+      </form>
+    </section>
+
+    <section>
+      <h2>Información adicional</h2>
+      <p>Puedes seguirme en mis redes o consultar mi repositorio de proyectos:</p>
+      <ul>
+        <li><a href="https://github.com/LBL-92" target="_blank">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mini IMDB - Creado por Lisa Báez</p>
+    <p>
+      <a href="index.html">Volver al inicio</a> | 
+      <a href="acerca.html">Acerca de</a>
+    </p>
+  </footer>
+</body>
+</html>
